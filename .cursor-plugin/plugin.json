@@ -1,0 +1,34 @@
+{
+  "name": "blootrue",
+  "displayName": "BlooTrue Reviews",
+  "version": "1.0.0",
+  "description": "Show your real reviews from Google and 20+ other platforms on any website. The BlooTrue MCP server lists your widgets and gives the exact embed code for your stack, and the skill places it in your project.",
+  "author": {
+    "name": "BlooLab Technologies Inc.",
+    "email": "info@blootrue.com"
+  },
+  "publisher": "BlooTrue",
+  "homepage": "https://www.blootrue.com/docs/agents",
+  "repository": "https://github.com/bloolab/blootrue-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "blootrue",
+    "reviews",
+    "google reviews",
+    "testimonials",
+    "reviews widget",
+    "social proof",
+    "embed",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "blootrue",
+    "reviews",
+    "widgets",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
