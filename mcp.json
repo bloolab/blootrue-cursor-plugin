@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blootrue": {
+      "type": "http",
+      "url": "https://api.blootrue.com/mcp"
+    }
+  }
+}
