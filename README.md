@@ -1,6 +1,6 @@
 # BlooTrue Reviews for Cursor
 
-Show your real reviews from Google and 20+ other platforms on any website. This plugin connects Cursor to your BlooTrue account and teaches the agent to add your reviews widget to a project the right way.
+Show your real reviews from Google and 36 other platforms on any website. This plugin connects Cursor to your BlooTrue account and teaches the agent to add your reviews widget to a project the right way.
 
 ## What's inside
 

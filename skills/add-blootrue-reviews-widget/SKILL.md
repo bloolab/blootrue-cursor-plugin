@@ -5,7 +5,7 @@ description: Add a BlooTrue reviews widget to a website or app (Next.js, React, 
 
 # Add a BlooTrue reviews widget to a website
 
-BlooTrue shows a business's real reviews from Google and 20+ other platforms in a widget that stays up to date. The widget loads the reviews itself. Your job is to put the embed code in the right place, exactly as the BlooTrue MCP server gives it.
+BlooTrue shows a business's real reviews from Google and 36 other platforms in a widget that stays up to date. The widget loads the reviews itself. Your job is to put the embed code in the right place, exactly as the BlooTrue MCP server gives it.
 
 ## Rules
 
